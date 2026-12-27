@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محل الملابس</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-hanger" viewBox="0 0 24 24"><path d="M12 4.2a2.6 2.6 0 0 1 2.6 2.6c0 1.6-1.4 2-1.4 3.4"/><path d="M13.2 10.2 20 15.4a2 2 0 0 1-1.2 3.6H5.2a2 2 0 0 1-1.2-3.6l6.8-5.2"/></symbol>
+<symbol id="i-tshirt" viewBox="0 0 24 24"><path d="M8.7 4.3 12 6.2l3.3-1.9 4.6 2.4-1.8 3.8-2.3-1.1v10.9H7.6V9.4L5.3 10.5 3.5 6.7z"/><path d="M9.8 4.7a2.6 2.6 0 0 0 4.4 0"/></symbol>
+<symbol id="i-shirt" viewBox="0 0 24 24"><path d="M9.2 3.6 12 6.3l2.8-2.7 3.3 1.7v14.8H5.9V5.3z"/><path d="M9.2 3.6 12 6.3l2.8-2.7"/><path d="M12 6.3v13.1"/><path d="M11.5 9.7h1M11.5 12.3h1M11.5 14.9h1"/></symbol>
+<symbol id="i-pants" viewBox="0 0 24 24"><path d="M7 3.5h10l.8 17h-4L12 11l-1.8 9.5h-4z"/><path d="M7 7.2h10"/></symbol>
+<symbol id="i-jacket" viewBox="0 0 24 24"><path d="M8.6 3.6 12 6.4l3.4-2.8 4 2.4-1.6 3.9-1.9-.8v11.5H8.1V9.1l-1.9.8-1.6-3.9z"/><path d="M12 6.4v14.2"/><path d="M9.4 6.9 12 12.6l2.6-5.7"/></symbol>
+<symbol id="i-dress" viewBox="0 0 24 24"><path d="M8.2 3.8h7.6l-.9 3.9 3.1 12.3H6l3.1-12.3z"/><path d="M9.1 7.7h5.8"/></symbol>
+<symbol id="i-blouse" viewBox="0 0 24 24"><path d="M9.2 3.5c0 1.6 1.2 2.6 2.8 2.6s2.8-1 2.8-2.6l4 2.3-1.7 4-2-.9v11.6H6.9V8.9l-2 .9-1.7-4z"/></symbol>
+<symbol id="i-knit" viewBox="0 0 24 24"><path d="M8.4 3.5 12 5.4l3.6-1.9 4.2 2.4-1.7 4-2-.8v11.4H7.9V9.1l-2 .8-1.7-4z"/><path d="M12 5.4v13.1"/></symbol>
+<symbol id="i-skirt" viewBox="0 0 24 24"><path d="M8 3.8h8l-1.2 3.6 3.2 12.2H6L9.2 7.4z"/><path d="M8.6 7.4h6.8"/></symbol>
+<symbol id="i-shorts" viewBox="0 0 24 24"><path d="M6.5 3.5h11l.7 9.4-1.2 7.6h-3.8L12 12.6l-1.2 7.9H7L5.8 12.9z"/><path d="M6 8.6h12"/></symbol>
+<symbol id="i-suit" viewBox="0 0 24 24"><path d="M8.8 3.5 12 6l3.2-2.5 3.9 2.3-1.5 3.9-1.9-.8v11.1H8.3V8.9l-1.9.8-1.5-3.9z"/><path d="M12 6v14"/></symbol>
+<symbol id="i-shoes" viewBox="0 0 24 24"><path d="M3.5 16.5v-3.2c0-.6.4-1.1 1-1.2l3.6-.8 2.3-3.1c.3-.4.8-.6 1.3-.5l1.4.2c.5.1.9.5 1 1l.4 1.7 4.4 1.3c1 .3 1.7 1.2 1.7 2.3v2.3z"/><path d="M3.5 13.9h17"/></symbol>
+<symbol id="i-belt" viewBox="0 0 24 24"><rect x="2.5" y="9.5" width="19" height="5" rx="1.6"/><rect x="9.6" y="8.2" width="4.8" height="7.6" rx="1.2"/></symbol>
+<symbol id="i-kids" viewBox="0 0 24 24"><path d="M9 3.8 12 5.4l3-1.6 3.7 1.9-1.3 3.2-1.8-.8v4.4l2.3 3-1.5 1.5-2.4-2.7v6.2H9.9v-6.2l-2.4 2.7-1.5-1.5 2.3-3V8.1l-1.8.8L5.3 5.7z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M4.5 14.2c0-4.1 3.4-7.4 7.5-7.4s7.5 3.3 7.5 7.4"/><path d="M4.5 14.2h15M19.5 14.2c1.6 0 2.6.9 2.6 2.2H4.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M4.5 8h15l-1.2 12.5H5.7z"/><path d="M8.6 8V6.2a3.4 3.4 0 0 1 6.8 0V8"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.6"/><path d="m16 16 4.2 4.2"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8.5V5.5A1.5 1.5 0 0 1 5.5 4h3M15.5 4H19a1.5 1.5 0 0 1 1.5 1.5v3M20 15.5v3A1.5 1.5 0 0 1 18.5 20h-3M8.5 20h-3A1.5 1.5 0 0 1 4 18.5v-3M4 12h16"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.4 3.1-5.6 7-5.6s7 2.2 7 5.6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 3.8-2 1.4a11 11 0 0 0 5.3 5.3l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M5.5 3.5h10.2l3 3v13.2a.8.8 0 0 1-.8.8H5.5a.8.8 0 0 1-.8-.8V4.3a.8.8 0 0 1 .8-.8z"/><path d="M8.4 3.5v5.2h7.2V3.5"/><rect x="8.4" y="13.2" width="7.2" height="7.1" rx=".8"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8.2V3.5h10v4.7"/><path d="M7 17.5H5.2A1.7 1.7 0 0 1 3.5 15.8v-4a1.7 1.7 0 0 1 1.7-1.7h13.6a1.7 1.7 0 0 1 1.7 1.7v4a1.7 1.7 0 0 1-1.7 1.7H17"/><rect x="7" y="13.6" width="10" height="6.9" rx="1.2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.6 4.4 4.4L19 6.6"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20.4 12a8.4 8.4 0 1 1-2.7-6.2"/><path d="M20.4 3.6v6h-6"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9.5" cy="19.5" r="1.6"/><circle cx="17.5" cy="19.5" r="1.6"/><path d="M2.8 3.8h2.6l2.5 11.1h11l2.2-8.3H6.4"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="2.8" y="5.5" width="18.4" height="13" rx="2.4"/><path d="M2.8 10h18.4M6.4 14.6h3.2"/></symbol>
+<symbol id="i-cash" viewBox="0 0 24 24"><rect x="2.8" y="6.5" width="18.4" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6V20a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20z"/><path d="M9.6 21.4v-6.6h4.8v6.6"/></symbol>
+<symbol id="i-sales" viewBox="0 0 24 24"><path d="M5 3.5h9.5L20 9v11.5H5z"/><path d="M14 3.5V9h5.5M8.5 13h7M8.5 16.5h4.5"/></symbol>
+<symbol id="i-return" viewBox="0 0 24 24"><path d="M4 9.5h11.5a4.5 4.5 0 1 1 0 9H9"/><path d="m8 5.4-4 4.1 4 4.1"/></symbol>
+<symbol id="i-barcode" viewBox="0 0 24 24"><path d="M3.5 5v14M6.4 5v14M9.6 5v14M13.4 5v14M16.3 5v14M20.5 5v14"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M11.4 3.5H20v8.6l-8.7 8.7a1.6 1.6 0 0 1-2.3 0l-6.3-6.3a1.6 1.6 0 0 1 0-2.3z"/><circle cx="16.2" cy="7.8" r="1.2"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="3"/><path d="M3.5 10.5h17M16 14.5h.01"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><path d="M8 4.5h8v15H8z"/><path d="M10.5 8.5h3M10.5 12h3M10.5 15.5h3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3.5 20.5h17M7.5 20.5v-9M12 20.5V5.5M16.5 20.5v-6"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.5v2.6M12 17.9v2.6M3.5 12h2.6M17.9 12h2.6M6 6l1.8 1.8M16.2 16.2 18 18M18 6l-1.8 1.8M7.8 16.2 6 18"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.4M12 7.9h.01"/></symbol>
+<symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3.6v7.2"/><path d="M7.4 6.6a7.4 7.4 0 1 0 9.2 0"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6.4 6.4l11.2 11.2M17.6 6.4 6.4 17.6"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9.2 7V4.8h5.6V7M6.4 7l.9 13h9.4l.9-13"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4Z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+</defs></svg>
+
+<div class="app">
+  <main class="main">
+    <header class="top">
+      <div class="brand">
+        <div class="lg" id="brandLogo"><svg><use href="#i-hanger"/></svg></div>
+        <div><h1 id="storeName">محل الملابس</h1><p id="storeTag">نظام إدارة المحل</p></div>
+      </div>
+      <div class="search" id="searchWrap">
+        <svg><use href="#i-search"/></svg>
+        <input id="q" placeholder="ابحث عن صنف…" autocomplete="off">
+      </div>
+      <button class="scan" id="scanBtn"><svg><use href="#i-scan"/></svg>امسح الباركود</button>
+      <div class="clock"><b id="todayLabel">—</b><span id="todaySub">—</span></div>
+      <div class="who">
+        <div class="av"><svg><use href="#i-user"/></svg></div>
+        <div><b id="userName">مدير النظام</b><span id="userRole">مدير</span></div>
+        <button class="btn ghost" id="mgrBtn" style="margin-inline-start:8px">دخول مدير</button>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="cart" id="cart">
+        <h3><svg><use href="#i-cart"/></svg><span>فاتورة المبيعات</span><em id="cartMeta">—</em></h3>
+        <div id="homeImport"></div>
+        <div id="dataWarn"></div>
+        <div class="cust"><svg><use href="#i-user"/></svg><input id="customer" placeholder="عميل نقدي — أو اكتب الاسم"></div>
+        <div class="cust"><svg><use href="#i-phone"/></svg><input id="custPhone" inputmode="numeric" placeholder="رقم العميل (اختياري)"></div>
+        <div class="cust note"><svg><use href="#i-edit"/></svg><input id="saleNote" placeholder="ملاحظة على الفاتورة (اختياري)"></div>
+        <div class="lines" id="cartLines"></div>
+        <div class="totals">
+          <div><span>المجموع الفرعي</span><b id="subtotal">0.00</b></div>
+          <div class="disc"><span>الخصم</span><input id="discount" type="text" inputmode="decimal" autocomplete="off" value="0" placeholder="0"></div>
+          <div id="taxRow"><span>الضريبة (<span id="taxPct">14</span>%)</span><b id="taxVal">0.00</b></div>
+          <div class="grand"><span>الإجمالي الكلي</span><b id="total">0.00</b></div>
+          <div class="pay" id="paidRow" style="display:none">
+            <input id="paid" type="text" inputmode="decimal" autocomplete="off" value="" placeholder="0.00">
+            <label class="split" title="مقسوم"><input type="checkbox" id="paySplit"> مقسوم</label>
+          </div>
+          <div class="pay split-always" id="splitRow">
+            <span>مدفوع نقدي</span><input id="paidCash" type="text" inputmode="decimal" autocomplete="off" value="" placeholder="0.00">
+            <span>مدفوع فيزا</span><input id="paidCard" type="text" inputmode="decimal" autocomplete="off" value="" placeholder="0.00">
+          </div>
+          <div class="hint split-hint" id="payHint">فاضيين = دفع كامل بالزرار · أو اكتب اللي اتدفع فعلًا</div>
+          <div class="split-sum okbox" id="splitSummary" style="display:none"></div>
+          <div class="due" id="dueRow" style="display:none"><span>المتبقي على العميل</span><b id="dueVal">0.00</b></div>
+          <div class="due change" id="changeRow" style="display:none"><span>الفكة للعميل</span><b id="changeVal">0.00</b></div>
+        </div>
+        <div class="cartfoot" id="todayBox">—</div>
+      </section>
+
+      <div class="sale">
+        <section class="view" id="v-sale">
+          <div class="catswrap">
+            <button class="catnav prev" id="catPrev" type="button" aria-label="تصنيفات قبل">‹</button>
+            <div class="cats" id="catChips"></div>
+            <button class="catnav next" id="catNext" type="button" aria-label="تصنيفات بعد">›</button>
+          </div>
+          <div class="grid" id="productGrid"></div>
+          <div class="acts">
+            <button class="print" id="btnPrint80" title="يعيد طباعة آخر فاتورة محفوظة"><svg><use href="#i-print"/></svg>إعادة طباعة</button>
+            <button class="pay-card" id="btnPayCard"><span class="bl"><svg><use href="#i-card"/></svg>دفع إلكتروني</span><small>تحصيل كامل بالفيزا</small></button>
+            <button class="pay-cash" id="btnPayCash"><span class="bl"><svg><use href="#i-cash"/></svg>دفع نقدي</span><small>تحصيل كامل نقدي</small></button>
+            <button class="done" id="btnSave" title="بيحفظ الفاتورة آجل من غير تحصيل ومن غير طباعة"><span class="bl"><svg><use href="#i-check"/></svg>حفظ آجل</span><small>من غير أي تحصيل</small></button>
+            <button class="done splitpay" id="btnPaySplit" style="display:none"><span class="bl"><svg><use href="#i-check"/></svg>حفظ الفاتورة (مقسوم)</span><small>نقدي + فيزا اللي كتبتهم فوق</small></button>
+          </div>
+        </section>
+
+        <section class="view hidden" id="v-products">
+          <div class="bar"><h2><b>الأصناف</b> · إدارة المخزون</h2>
+            <div class="chips">
+              <button class="btn" id="btnLabels"><svg><use href="#i-tag"/></svg>طباعة باركودات</button>
+              <button class="btn primary" id="btnNewProduct"><svg><use href="#i-plus"/></svg>صنف جديد</button>
+            </div>
+          </div>
+          <div class="pane" id="productsPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-sales">
+          <div class="bar"><h2><b>مبيعات النهاردة</b> · اضغط «مرتجع» لرجوع الفاتورة للمخزون</h2></div>
+          <div class="pane" id="salesPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-purchases">
+          <div class="bar"><h2><b>المشتريات</b> · بضاعة داخلة من الموردين</h2></div>
+          <div class="pane" id="purchasesPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-customers">
+          <div class="bar"><h2><b>العملاء والآجل</b> · مين عليه فلوس وكام</h2></div>
+          <div class="pane" id="customersPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-suppliers">
+          <div class="bar"><h2><b>الموردين</b> · إجمالي الشراء والمدفوع والمتبقي للمورد</h2></div>
+          <div class="pane" id="suppliersPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-close">
+          <div class="bar"><h2><b>إقفال اليوم</b> · النقدي المتوقع في الدرج والفرق</h2></div>
+          <div class="pane" id="closePane"></div>
+        </section>
+
+        <section class="view hidden" id="v-expenses">
+          <div class="bar"><h2><b>المصاريف</b> · اليومية والإيجار</h2></div>
+          <div class="pane" id="expensesPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-count">
+          <div class="bar"><h2><b>جرد آخر اليوم</b></h2><div class="chips"><span class="chip" id="countDate"></span></div></div>
+          <div class="pane" id="countPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-reports">
+          <div class="bar"><h2><b>التقارير</b></h2>
+            <div class="chips"><button class="chip on" data-rep="day">اليوم</button><button class="chip" data-rep="month">الشهر</button><button class="chip" data-rep="range">فترة</button></div>
+          </div>
+          <div class="pane" id="reportsPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-settings">
+          <div class="bar"><h2><b>الإعدادات</b></h2></div>
+          <div class="pane" id="settingsPane"></div>
+        </section>
+
+        <section class="view hidden" id="v-about">
+          <div class="bar"><h2><b>حول البرنامج</b></h2></div>
+          <div class="pane" id="aboutPane"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <aside class="rail">
+    <div class="mark"><svg><use href="#i-hanger"/></svg></div>
+    <button data-view="sale" class="on"><svg><use href="#i-home"/></svg>الرئيسية</button>
+    <button data-view="sales"><svg><use href="#i-sales"/></svg>مبيعات ومرتجعات</button>
+    <button data-view="products"><svg><use href="#i-tag"/></svg>الأصناف</button>
+    <button data-view="purchases"><svg><use href="#i-cart"/></svg>المشتريات</button>
+    <button data-view="customers"><svg><use href="#i-user"/></svg>العملاء والآجل</button>
+    <button data-view="suppliers"><svg><use href="#i-user"/></svg>الموردين</button>
+    <button data-view="expenses"><svg><use href="#i-wallet"/></svg>المصاريف</button>
+    <button data-view="count"><svg><use href="#i-clip"/></svg>الجرد</button>
+    <button data-view="close"><svg><use href="#i-wallet"/></svg>إقفال اليوم</button>
+    <button data-view="reports"><svg><use href="#i-chart"/></svg>التقارير</button>
+    <button data-view="settings"><svg><use href="#i-gear"/></svg>الإعدادات</button>
+    <button data-view="about"><svg><use href="#i-info"/></svg>حول البرنامج</button>
+    <div class="sp"></div>
+    <button class="out" id="btnExit"><svg><use href="#i-power"/></svg>خروج</button>
+  </aside>
+</div>
+
+<b id="pCount" style="display:none"></b>
+<button id="btnPrintA4" style="display:none"></button>
+<div class="toast" id="toast"></div>
+<div class="modal hidden" id="modal"><div class="sheet" id="modalSheet"></div></div>
+<iframe id="printFrame" style="display:none"></iframe>
+<script src="lib-photos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
